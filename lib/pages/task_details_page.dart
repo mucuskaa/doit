@@ -57,7 +57,9 @@ class TaskDetailsPage extends StatelessWidget {
                 children: [
                   Expanded(
                     child: ElevatedButton(
-                      onPressed: () {},
+                      onPressed: () {
+                        Navigator.pop(context);
+                      },
                       style: ElevatedButton.styleFrom(
                         backgroundColor: Color(0xFFB50000),
                         minimumSize: Size(165, 45),
@@ -104,7 +106,13 @@ class TaskDetailsPage extends StatelessWidget {
               Spacer(),
 
               ElevatedButton(
-                onPressed: () {},
+                onPressed: () {
+                  Navigator.pushNamedAndRemoveUntil(
+                    context,
+                    '/home',
+                        (route) => false,
+                  );
+                },
                 style: ElevatedButton.styleFrom(
                   backgroundColor: Color(0xFF0EA5E9),
                   minimumSize: Size(165, 51),

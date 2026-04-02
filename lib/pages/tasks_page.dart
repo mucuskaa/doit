@@ -57,7 +57,9 @@ class TasksPage extends StatelessWidget {
                 ),
                 SizedBox(height: 16),
                 ElevatedButton(
-                  onPressed: () {},
+                  onPressed: () {
+                    Navigator.pop(context);
+                  },
                   style: ElevatedButton.styleFrom(
                     backgroundColor: Color(0xFF0EA5E9),
                     minimumSize: Size(165, 51),
@@ -78,7 +80,9 @@ class TasksPage extends StatelessWidget {
                 SizedBox(height: 16),
 
                 ElevatedButton(
-                  onPressed: () {},
+                  onPressed: () {
+                    Navigator.pushNamed(context, '/create');
+                  },
                   style: ElevatedButton.styleFrom(
                     backgroundColor: Color(0xFF0EA5E9),
                     minimumSize: Size(165, 51),
