@@ -62,7 +62,9 @@ class CreateTaskPage extends StatelessWidget {
                   children: [
                     Expanded(
                       child: ElevatedButton(
-                        onPressed: () {},
+                        onPressed: () {
+                          Navigator.pop(context);
+                        },
                         style: ElevatedButton.styleFrom(
                           backgroundColor: Colors.white,
                           minimumSize: Size(165, 45),
@@ -85,7 +87,9 @@ class CreateTaskPage extends StatelessWidget {
 
                     Expanded(
                       child: ElevatedButton(
-                        onPressed: () {},
+                        onPressed: () {
+                          Navigator.pushNamed(context, '/details');
+                        },
                         style: ElevatedButton.styleFrom(
                           backgroundColor: Color(0xFF0EA5E9),
                           minimumSize: Size(165, 45),
@@ -109,7 +113,9 @@ class CreateTaskPage extends StatelessWidget {
                 Spacer(),
 
                 ElevatedButton(
-                  onPressed: () {},
+                  onPressed: () {
+                    Navigator.pop(context);
+                  },
                   style: ElevatedButton.styleFrom(
                     backgroundColor: Color(0xFF0EA5E9),
                     minimumSize: Size(165, 51),
@@ -118,7 +124,7 @@ class CreateTaskPage extends StatelessWidget {
                     ),
                   ),
                   child: Text(
-                    'Back Home',
+                    'Back',
                     style: TextStyle(
                       fontSize: 14,
                       fontWeight: FontWeight.w500,

@@ -33,7 +33,13 @@ class EnterPage extends StatelessWidget {
                   padding: EdgeInsetsGeometry.all(0),
                   fixedSize: Size(70, 70),
                 ),
-                onPressed: () {},
+                onPressed: () {
+                  Navigator.pushNamedAndRemoveUntil(
+                    context,
+                    '/home',
+                        (route) => false,
+                  );
+                },
                 child: Image.asset(
                     'assets/images/next_button.png'
                 ),

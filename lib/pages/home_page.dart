@@ -50,7 +50,9 @@ class HomePage extends StatelessWidget {
               Spacer(),
 
               ElevatedButton(
-                onPressed: () {},
+                onPressed: () {
+                  Navigator.pushNamed(context, '/tasks');
+                },
                 style: ElevatedButton.styleFrom(
                   backgroundColor: Color(0xFF0EA5E9),
                   minimumSize: Size(165, 51),
@@ -69,7 +71,9 @@ class HomePage extends StatelessWidget {
               ),
               SizedBox(height: 16),
               ElevatedButton(
-                onPressed: () {},
+                onPressed: () {
+                  Navigator.pushNamed(context, '/create');
+                  },
                 style: ElevatedButton.styleFrom(
                   backgroundColor: Color(0xFF0EA5E9),
                   minimumSize: Size(165, 51),
